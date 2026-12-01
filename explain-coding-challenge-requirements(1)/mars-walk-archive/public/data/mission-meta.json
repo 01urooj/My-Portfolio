@@ -1,0 +1,22 @@
+{
+  "traverse": {
+    "sourceUrl": "https://mars.nasa.gov/mmgis-maps/M20/Layers/json/M20_traverse.json",
+    "lastModified": "Wed, 28 Oct 2026 15:05:03 GMT",
+    "fetchedAt": "2026-11-08T11:18:29.930Z"
+  },
+  "waypoints": {
+    "sourceUrl": "https://mars.nasa.gov/mmgis-maps/M20/Layers/json/M20_waypoints.json",
+    "lastModified": "Wed, 28 Oct 2026 15:05:06 GMT",
+    "fetchedAt": "2026-11-08T11:18:30.063Z"
+  },
+  "samples": {
+    "sourceUrl": "https://mars.nasa.gov/mmgis-maps/M20/Layers/json/M20_SAMPLE_v3.json",
+    "lastModified": "Fri, 23 Jan 2026 02:11:09 GMT",
+    "fetchedAt": "2026-11-08T11:18:30.183Z"
+  },
+  "weather": {
+    "sourceUrl": "https://mars.nasa.gov/rss/api/?feed=weather&category=mars2020&feedtype=json",
+    "lastModified": null,
+    "fetchedAt": "2026-11-08T11:18:30.203Z"
+  }
+}
